@@ -1,0 +1,493 @@
+1. Sum of array
+
+👉 Input: [10, 20, 30]
+👉 Output: 60
+
+
+import java.util.Scanner;
+
+public class SumofArray{
+
+public static void main(String[]args){
+
+Scanner input = new Scanner(System.in);
+
+System.out.println("Welcome to the Sum of Array");
+
+System.out.println("Enter the size of the array:");
+  
+int n = input.nextInt();    // SO THIS LINE TAKE THE INPUT FORM THE USER KEYBOARD
+
+// THIS WILL DEFINE THE ARRAY   OR CREATE A ARRAY 
+ int[] arr =  new int[n];
+// PRINT THE ELEMENT OF THE ARRAY 
+System.out.println("Enter the Element:");
+  for(int i=0;i<n; i++){
+   arr[i] = input.nextInt();  
+}
+int sum= sumArray(arr);
+ System.out.println("Sum of array is: " + sum);
+
+}
+  public static int sumArray(int[] arr) {
+    int sum = 0;
+
+    for (int i = 0; i < arr.length; i++) {
+        sum += arr[i];
+    }
+
+    return sum;
+}
+}
+
+
+
+
+
+
+
+/***
+2. Average of array
+
+👉 Formula: sum / count
+
+import java.util.Scanner;
+public class Averageofarray{
+public static void main(String[]args){
+
+Scanner input = new Scanner(System.in);
+
+System.out.println("Enter the size of Array:");
+
+int n = input.nextInt();  // take input from the keyboard 
+
+int[] arr = new int[n]; // Create a Array 
+
+
+System.out.println("Enter the Element of the Array:");
+
+for(int i=0;i<arr.length;i++){
+
+ arr[i] = input.nextInt();  
+ 
+     
+}
+double Average = calculateAverage(arr);  
+ System.out.println("Average of array is: " + average);
+
+}
+public static double calculateAverage(int[] arr){
+
+  // here we will write the logic for average.
+  int sum = 0;
+
+        for (int i = 0; i < arr.length; i++) {
+            sum += arr[i];
+        }
+
+        return (double) sum / arr.length;
+ 
+    
+ 
+}
+
+
+}
+
+
+
+3. Find largest element
+
+👉 Input: [5, 9, 2, 15, 7]
+👉 Output: 15
+
+import java.util.Scanner;
+
+public class Largest{
+public static void main(String[]args){
+
+Scanner input = new Scanner(System.in);
+
+System.out.println("Welcome to the finding the largest number in array :");
+System.out.println("Enter the size of the array:");
+ int z=input.nextInt();
+
+int[] arr= new int[z];
+System.out.println("Enter the number of element:");
+
+for(int i=0;i<arr.length;i++){
+arr[i]=input.nextInt();
+}
+int lar=larger(arr);
+System.out.println("The largest number in array is " +lar);
+
+}
+  public static int larger(int[] a){
+
+   int max=a[0]; 
+   for(int i=1;i<a.length;i++){
+    if(a[i]>max){
+    max=a[i];
+}
+}
+   return max;
+
+}
+
+
+}
+ 
+
+
+
+4. Find smallest element
+
+👉 Input: [5, 9, 2, 15, 7]
+👉 Output: 2
+
+import java.util.Scanner;
+
+public class Smallest{
+
+public static void main(String[]agrs){
+
+Scanner input= new Scanner(System.in);
+
+System.out.println("Welcome to the Finding the Smallest element:");
+
+System.out.println("Enter the size of the Array: ");
+int z=input.nextInt();
+
+int[] arr = new int[z];
+
+System.out.println("Enter the number of element:");
+
+for(int i=0;i<arr.length;i++){
+arr[i]=input.nextInt();
+
+}
+ int min=Smallestelement(arr);
+
+System.out.println("The Smallest array element is :" +min);
+
+input.close();
+
+
+}
+
+ public static int Smallestelement(int [] a){
+   
+int min = a[0]; 
+for(int i=1;i<a.length;i++){
+
+if(a[i]<min){
+min=a[i];
+
+}
+}
+
+  return min;
+}
+
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+5. Count even numbers
+
+👉 Input: [2, 3, 4, 5, 6]
+👉 Output: 3
+
+import java.util.Scanner;
+
+public class Even{
+
+public static void main(String[]args){
+
+Scanner input = new Scanner(System.in);
+
+
+System.out.println("Welcome to the even count in array :");
+
+System.out.println("Enter the size of the Array: ");
+
+int z = input.nextInt();
+
+int[] arr=new int[z];
+
+System.out.println("Enter the element of the array: ");
+
+for(int i=0;i<arr.length;i++){
+arr[i]=input.nextInt();
+
+
+}
+
+int even = Even(arr);
+System.out.println("Print the count of the even number " +even);
+
+input.close();
+
+// yha pe hum ky kr rhe h ki element print kr diye hai 
+
+
+
+}
+
+public static int Even(int[]a){
+      
+   int count=0;
+ for(int i=0;i<a.length;i++ ){
+  
+if (int a[i] %2 ==0) {
+
+     count++;
+
+
+   }
+}
+
+return count;
+
+
+   } 
+}
+
+
+
+
+
+
+🟡 LEVEL 2: Core Logic Building
+6. Count odd numbers
+
+👉 Same logic as even
+
+import java.util.Scanner;
+
+public class odd{
+
+public static void main(String[]args){
+ 
+Scanner input = new Scanner(System.in);
+System.out.println("Welcome to the Counting the odd number::");
+System.out.println("Enter the size of the array :");
+
+int z = input.nextInt();
+
+int[] arr= new int[z];
+System.out.println(" Enter the element of the array:");
+ for(int i=0;i<arr.length;i++){
+  arr[i]=input.nextInt();
+System.out.println("Print the array " + arr[i]);
+}
+// Calling the Function 
+
+int odd = odd(arr);
+input.close();
+System.out.println(" count of the odd number " + odd);
+}
+
+public static int odd(int[] a){
+int count=0;
+
+for(int i=0; i<a.length;i++){
+
+if(a[i]%2 !=0)
+count++;
+}
+return count;
+}
+
+}
+
+
+7. Search an element (linear search)
+
+👉 Input: array + key
+👉 Output: found / not found
+
+
+
+
+   
+
+
+8. Find index of element
+
+👉 Input: [10, 20, 30], key = 20
+👉 Output: 1
+
+
+
+// input will be taken from the user 
+// then i will take a key  the key will define the index of the array  
+// like i will take a array 
+
+//  int[] arr={1,23,45,6,54,343,23,23324,345,431,34}; 
+
+// so in this i will any of the key like i take  5   so what will happen in this   if i apply the condition so the condition will be  if arr[i]==key;  then return 0 other wise return -1; for not found 
+
+
+9. Reverse array
+
+👉 Input: [1, 2, 3, 4]
+👉 Output: [4, 3, 2, 1]
+
+
+
+10. Sum of even numbers only
+
+👉 Input: [1,2,3,4,5,6]
+👉 Output: 12
+
+import java.util.Scanner;
+
+public class Sumeven {
+
+public Static void main(String[]args){
+
+Scanner input = new Scanner(System.in);
+
+System.out.println("Welcome to the Sum of the even sum in an array :");
+
+System.out.println("Enter the size of the array: ");
+int z=input.nextInt();
+
+int[] arr = new int[z];
+
+System.out.println("enter the element of the array:");
+ 
+
+
+for(int i=0;i<arr.length;i++){
+arr[i]= input.nextInt();
+
+}
+  // calling the function..........
+
+int even= evensum(arr);
+System.out.println("The Sum of the even number is :" +even);
+
+input.close();
+}
+public static int evensum(int[] a){
+
+int sum=0;
+
+for(int i=0;i<a.length;i++){
+   
+  if (a[i]%2==0) {
+
+    sum +=arr[];
+}
+}
+ return sum ;  
+  
+}
+
+}
+
+
+
+
+🔴 LEVEL 3: Interview Ready
+11. Second largest element
+
+👉 Input: [10, 50, 30, 20]
+👉 Output: 30
+
+import java.util.Scanner;
+public class Second{
+
+public static void main(String[]args){
+Scanner input = new Scanner(System.in);
+
+System.out.println("Welcome to the finding the Second largest number in the array:");
+
+System.out.println("Enter the size of the array: ");
+
+int z = input.nextInt();
+
+int[] arr= new int[z];
+System.out.println("Enter the Element of the Array: ");
+
+for(int i=1; i>arr.length;i++){
+
+arr[i]=input.nextInt();
+
+}
+
+// Function calling....
+int second=Secondnum(arr);
+System.out.println("The second largest element is: " + second);
+input.close();
+
+}
+
+public static int Secondnum(int[] a) {
+
+    int max = Integer.MIN_VALUE;
+    int second = Integer.MIN_VALUE;
+
+    for (int i = 0; i < a.length; i++) {
+
+        if (a[i] > max) {
+            second = max;
+            max = a[i];
+        } else if (a[i] > second && a[i] != max) {
+            second = a[i];
+        }
+    }
+
+    return second;
+
+}
+
+}
+
+
+
+
+
+12. Check if array is sorted
+
+👉 Input: [1,2,3,4] → true
+👉 Input: [1,3,2] → false
+
+import java.util.Scanner;
+import java.util.Arrays;
+
+
+
+
+13. Count occurrences of a number
+
+👉 Input: [1,2,2,3,2], key = 2
+👉 Output: 3
+
+14. Remove duplicates (basic idea)
+
+👉 Input: [1,1,2,2,3]
+👉 Output: [1,2,3]
+
+15. Rotate array by 1 step
+
+👉 Input: [1,2,3,4]
+👉 Output: [4,1,2,3]    
+
+***/
